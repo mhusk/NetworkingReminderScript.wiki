@@ -18,7 +18,7 @@ You will get a message saying it needs to review permissions. Click **Advanced**
 
 ![image](https://user-images.githubusercontent.com/40217812/105241929-f6fe6f80-5b3b-11eb-9193-d32ef5fcdf8d.png)
 
-9. If you want to see what an email will look like you can go to the toolbar and select **EmailReminder**
+9. If you want to see what an email will look like you can go to the toolbar and select **EmailReminder** and then select **Run**
 
 ![image](https://user-images.githubusercontent.com/40217812/105244723-ec91a500-5b3e-11eb-994c-1476bb903e44.png)
 
