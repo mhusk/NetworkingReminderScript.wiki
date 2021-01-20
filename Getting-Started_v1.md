@@ -20,4 +20,9 @@ You will get a message saying it needs to review permissions. Click **Advanced**
 
 9. If you want to see what an email will look like you can go to the toolbar and select **EmailReminder**
 
-You should get some
+![image](https://user-images.githubusercontent.com/40217812/105244723-ec91a500-5b3e-11eb-994c-1476bb903e44.png)
+
+
+10. You should get an email that looks something like this:
+
+
