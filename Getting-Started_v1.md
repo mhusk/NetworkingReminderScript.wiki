@@ -25,4 +25,6 @@ You will get a message saying it needs to review permissions. Click **Advanced**
 
 10. You should get an email that looks something like this:
 
+![image](https://user-images.githubusercontent.com/40217812/105245072-62960c00-5b3f-11eb-8b95-f60b3d383305.png)
+
 
